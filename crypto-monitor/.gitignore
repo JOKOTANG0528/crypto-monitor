@@ -1,0 +1,12 @@
+crypto-monitor-backend/
+crypto-monitor-frontend/
+*.zip
+.DS_Store
+node_modules/
+build/
+dist/
+__pycache__/
+.env
+venv/
+
+
